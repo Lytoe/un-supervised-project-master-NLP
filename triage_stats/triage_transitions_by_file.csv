@@ -1,0 +1,209 @@
+file,state,decision,count
+S001_final_transcript_review.xlsx,correct,ok,26
+S001_final_transcript_review.xlsx,flawed,ok,7
+S001_final_transcript_review.xlsx,flawed,x,2
+S001_final_transcript_review.xlsx,correct,x,2
+S001_final_transcript_review.xlsx,interjection,x,1
+S001_final_transcript_review.xlsx,flawed,m,1
+S001_final_transcript_review.xlsx,flawed,inv,1
+S002_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,26
+S002_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,5
+S002_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,20
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,9
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,5
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,2
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,m,1
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,1
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,20
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,1
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,inv,1
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,1
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,6
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,inv,5
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,3
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,3
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,ok,1
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,1
+S006_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,10
+S006_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,6
+S006_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,4
+S006_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,10
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,s,3
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,2
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,2
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,s,2
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,inv,1
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,(blank),1
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,23
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,s,4
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,2
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,2
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,(blank),1
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,s,1
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,16
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,5
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,3
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,inv,2
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,2
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,1
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,8
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,4
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,3
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,3
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,2
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,1
+S011_J_T_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,7
+S011_J_T_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,6
+S011_J_T_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,4
+S011_J_T_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,3
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,21
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,7
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,3
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,1
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,s,1
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,1
+S013_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,9
+S013_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,2
+S013_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,1
+S013_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,ok,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,17
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,ok,4
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,3
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,s,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,inv,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,m,1
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,1
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,16
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,4
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,3
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,ok,1
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,1
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,(blank),1
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,25
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,5
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,3
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,2
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,1
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,s,1
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,1
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,m,1
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,11
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,3
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,2
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,1
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,1
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,ok,1
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,ok,12
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,m,5
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,interjection,x,4
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,x,3
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,(blank),2
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,flawed,ok,2
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,x,1
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,correct,m,1
+S019_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,9
+S019_M_P_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,4
+S019_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,2
+S019_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,1
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,15
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,3
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,2
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,x,1
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,ok,1
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,m,1
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,1
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,8
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,8
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,4
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,2
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,m,1
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,10
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,4
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,3
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,1
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,s,1
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,ok,1
+S023_M_P_comparison - Feuille 1_review.xlsx,correct,ok,11
+S023_M_P_comparison - Feuille 1_review.xlsx,interjection,x,5
+S023_M_P_comparison - Feuille 1_review.xlsx,flawed,x,3
+S023_M_P_comparison - Feuille 1_review.xlsx,flawed,ok,2
+S023_M_P_comparison - Feuille 1_review.xlsx,correct,m,1
+S023_M_P_comparison - Feuille 1_review.xlsx,flawed,m,1
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,18
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,correct,m,3
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,2
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,2
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,2
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,flawed,ok,1
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,correct,ok,22
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,interjection,x,3
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,flawed,x,3
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,flawed,m,2
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,flawed,ok,2
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,correct,x,1
+S026_M_N_clauses_combined_Final_version_review.xlsx,correct,ok,15
+S026_M_N_clauses_combined_Final_version_review.xlsx,interjection,x,5
+S026_M_N_clauses_combined_Final_version_review.xlsx,flawed,x,3
+S027_M_N_clauses_combined_Final_version_review.xlsx,correct,ok,18
+S027_M_N_clauses_combined_Final_version_review.xlsx,interjection,x,6
+S027_M_N_clauses_combined_Final_version_review.xlsx,flawed,x,5
+S027_M_N_clauses_combined_Final_version_review.xlsx,flawed,m,2
+S027_M_N_clauses_combined_Final_version_review.xlsx,flawed,ok,2
+S027_M_N_clauses_combined_Final_version_review.xlsx,correct,m,1
+S028_M_N_clauses_combined_Final_version_review.xlsx,correct,ok,7
+S028_M_N_clauses_combined_Final_version_review.xlsx,flawed,ok,2
+S028_M_N_clauses_combined_Final_version_review.xlsx,flawed,m,2
+S028_M_N_clauses_combined_Final_version_review.xlsx,flawed,x,2
+S028_M_N_clauses_combined_Final_version_review.xlsx,interjection,x,1
+S029_M_N_clauses_combined_Final_version_review.xlsx,correct,ok,17
+S029_M_N_clauses_combined_Final_version_review.xlsx,flawed,x,9
+S029_M_N_clauses_combined_Final_version_review.xlsx,interjection,x,7
+S029_M_N_clauses_combined_Final_version_review.xlsx,flawed,m,2
+S029_M_N_clauses_combined_Final_version_review.xlsx,flawed,ok,1
+S029_M_N_clauses_combined_Final_version_review.xlsx,correct,m,1
+S029_M_N_clauses_combined_Final_version_review.xlsx,correct,x,1
+S030_P_N_clauses_combined_Final_version_review.xlsx,correct,ok,15
+S030_P_N_clauses_combined_Final_version_review.xlsx,interjection,x,6
+S030_P_N_clauses_combined_Final_version_review.xlsx,flawed,s,3
+S030_P_N_clauses_combined_Final_version_review.xlsx,flawed,x,1
+S030_P_N_clauses_combined_Final_version_review.xlsx,flawed,m,1
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,correct,ok,22
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,interjection,x,6
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,flawed,x,5
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,correct,x,1
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,flawed,m,1
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,flawed,s,1
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,flawed,ok,1
+S032_P_N_clauses_combined_final_version_review.xlsx,correct,ok,17
+S032_P_N_clauses_combined_final_version_review.xlsx,flawed,ok,3
+S032_P_N_clauses_combined_final_version_review.xlsx,flawed,x,2
+S032_P_N_clauses_combined_final_version_review.xlsx,interjection,x,1
+S032_P_N_clauses_combined_final_version_review.xlsx,flawed,(blank),1
+S033_P_N_clauses_combined_final_version_review.xlsx,correct,ok,18
+S033_P_N_clauses_combined_final_version_review.xlsx,flawed,m,5
+S033_P_N_clauses_combined_final_version_review.xlsx,flawed,x,4
+S033_P_N_clauses_combined_final_version_review.xlsx,interjection,x,4
+S033_P_N_clauses_combined_final_version_review.xlsx,flawed,s,2
+S034_P_N_clauses_combined_final_version_review.xlsx,correct,ok,12
+S034_P_N_clauses_combined_final_version_review.xlsx,flawed,m,2
+S034_P_N_clauses_combined_final_version_review.xlsx,flawed,x,2
+S034_P_N_clauses_combined_final_version_review.xlsx,correct,x,1
+S034_P_N_clauses_combined_final_version_review.xlsx,correct,m,1
+S034_P_N_clauses_combined_final_version_review.xlsx,flawed,s,1
+S034_P_N_clauses_combined_final_version_review.xlsx,flawed,ok,1
+S035_P_N_clauses_combined_final_version_review.xlsx,correct,ok,16
+S035_P_N_clauses_combined_final_version_review.xlsx,flawed,x,7
+S035_P_N_clauses_combined_final_version_review.xlsx,flawed,m,3
+S035_P_N_clauses_combined_final_version_review.xlsx,interjection,x,3
+S035_P_N_clauses_combined_final_version_review.xlsx,flawed,ok,2
+S035_P_N_clauses_combined_final_version_review.xlsx,correct,m,1
+S036_P_N_clauses_combined_final_version _review.xlsx,correct,ok,7
+S036_P_N_clauses_combined_final_version _review.xlsx,flawed,m,3
+S036_P_N_clauses_combined_final_version _review.xlsx,flawed,x,2
+S036_P_N_clauses_combined_final_version _review.xlsx,interjection,x,1

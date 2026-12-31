@@ -1,0 +1,37 @@
+file,review_rows,state_correct,state_flawed,state_interjection,state_other,flawed_pct,dec_ok,dec_m,dec_s,dec_x,dec_inv,dec_blank,dec_other,mdd_text_filled
+S001_final_transcript_review.xlsx,40,28,11,1,0,27.5,33,1,0,5,1,0,0,5
+S002_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,32,26,6,0,0,18.8,27,0,0,5,0,0,0,1
+S003_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,38,22,7,9,0,18.4,22,1,0,15,0,0,0,7
+S004_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,24,1,22,1,0,91.7,2,0,0,21,1,0,0,4
+S005_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,19,6,9,4,0,47.4,10,0,0,4,5,0,0,4
+S006_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,21,4,11,6,0,52.4,5,0,0,16,0,0,0,0
+S007_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,21,15,4,2,0,19.0,10,0,5,4,1,1,0,6
+S008_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,33,28,5,0,0,15.2,23,2,5,2,0,1,0,6
+S009_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,29,4,23,2,0,79.3,8,0,0,19,2,0,0,2
+S010_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,21,11,6,4,0,28.6,10,1,0,10,0,0,0,0
+S011_J_T_clauses_combined_final_version - Sheet1_review.xlsx,20,7,7,6,0,35.0,7,4,0,9,0,0,0,3
+S012_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,34,22,5,7,0,14.7,21,1,1,11,0,0,0,4
+S013_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,13,9,3,1,0,23.1,10,2,0,1,0,0,0,2
+S014_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,30,18,5,7,0,16.7,22,2,1,4,1,0,0,3
+S015_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,27,16,6,5,0,22.2,18,1,0,7,0,1,0,2
+S016_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,39,27,11,1,0,28.2,30,4,1,4,0,0,0,16
+S017_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,19,11,4,4,0,21.1,13,1,0,5,0,0,0,3
+S018_J_T_clauses_combined_Final_version - Sheet1_review.xlsx,30,16,10,4,0,33.3,14,6,0,8,0,2,0,5
+S019_M_P_clauses_combined_final_version - Sheet1_review.xlsx,16,9,3,4,0,18.8,9,2,0,5,0,0,0,4
+S020_M_P_clauses_combined_final_version - Sheet1_review.xlsx,24,17,6,1,0,25.0,16,3,0,5,0,0,0,1
+S021_M_P_clauses_combined_final_version - Sheet1_review.xlsx,23,9,10,4,0,43.5,8,9,0,6,0,0,0,1
+S022_M_P_clauses_combined_final_version - Sheet1_review.xlsx,20,10,6,4,0,30.0,11,1,1,7,0,0,0,3
+S023_M_P_comparison - Feuille 1_review.xlsx,23,12,6,5,0,26.1,13,2,0,8,0,0,0,3
+S024_M_P_clauses_combined_final_version - Sheet1_review.xlsx,28,21,5,2,0,17.9,19,5,0,4,0,0,0,2
+S025_M_N_clauses_combined_Final_version - Feuille 1_review.xlsx,33,23,7,3,0,21.2,24,2,0,7,0,0,0,2
+S026_M_N_clauses_combined_Final_version_review.xlsx,23,15,3,5,0,13.0,15,0,0,8,0,0,0,0
+S027_M_N_clauses_combined_Final_version_review.xlsx,34,19,9,6,0,26.5,20,3,0,11,0,0,0,2
+S028_M_N_clauses_combined_Final_version_review.xlsx,14,7,6,1,0,42.9,9,2,0,3,0,0,0,0
+S029_M_N_clauses_combined_Final_version_review.xlsx,38,19,12,7,0,31.6,18,3,0,17,0,0,0,2
+S030_P_N_clauses_combined_Final_version_review.xlsx,26,15,5,6,0,19.2,15,1,3,7,0,0,0,3
+S031_P_N_clauses_combined_final_version - Sheet1_review.xlsx,37,23,8,6,0,21.6,23,1,1,12,0,0,0,4
+S032_P_N_clauses_combined_final_version_review.xlsx,24,17,6,1,0,25.0,20,0,0,3,0,1,0,4
+S033_P_N_clauses_combined_final_version_review.xlsx,33,18,11,4,0,33.3,18,5,2,8,0,0,0,5
+S034_P_N_clauses_combined_final_version_review.xlsx,20,14,6,0,0,30.0,13,3,1,3,0,0,0,6
+S035_P_N_clauses_combined_final_version_review.xlsx,32,17,12,3,0,37.5,18,4,0,10,0,0,0,4
+S036_P_N_clauses_combined_final_version _review.xlsx,13,7,5,1,0,38.5,7,3,0,3,0,0,0,1
